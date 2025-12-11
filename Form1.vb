@@ -70,10 +70,10 @@ Public Class Form1
 
         ' 모드 확인 및 설정
         If rdTToJ.Checked Then
-            confirmMsg = "타임제 -> 줄서기 변경하시겠습니까?"
+            confirmMsg = "타석 옵션을 줄서기 방식으로 변경하시겠습니까?"
             targetScript = FILE_QUEUE_SCRIPT
         Else
-            confirmMsg = "줄서기 -> 타임제 변경하시겠습니까?"
+            confirmMsg = "타석 옵션을 타임제 방식으로 변경하시겠습니까?"
             targetScript = FILE_TIME_SCRIPT
         End If
 
